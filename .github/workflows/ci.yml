@@ -82,7 +82,7 @@ jobs:
 
       # The scripts below are plain Node; no package install. mise.toml's
       # Node, checked against mise.lock.
-      - uses: jdx/mise-action@90f833d396d0cc3674b631d2d225e306476c303a # v5.2.10
+      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           version: 2026.11.10
           install_args: node
@@ -699,7 +699,7 @@ jobs:
           persist-credentials: true
 
       # No cache: this job holds the workflow's only write token.
-      - uses: jdx/mise-action@90f833d396d0cc3674b631d2d225e306476c303a # v5.2.10
+      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           version: 2026.11.10
           install_args: node
